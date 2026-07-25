@@ -20,23 +20,23 @@ namespace Ordering.Data
             {
                 new()
                 {
-                    UserName = "peter",
-                    FirstName = "Peter",
-                    LastName = "Parker",
-                    EmailAddress = "peterparker@eCommerce.net",
-                    AddressLine = "New York",
-                    Country = "USA",
+                    UserName = "rahul",
+                    FirstName = "Rahul",
+                    LastName = "Sahay",
+                    EmailAddress = "rahulsahay@eCommerce.net",
+                    AddressLine = "Bangalore",
+                    Country = "India",
                     TotalPrice = 750,
                     State = "KA",
                     ZipCode = "560001",
 
                     CardName = "Visa",
                     CardNumber = "4111111111111111",
-                    CreatedBy = "Peter",
+                    CreatedBy = "Rahul",
                     Expiration = "12/25",
                     Cvv = "123",
                     PaymentMethod = 1,
-                    LastModifiedBy = "Peter",
+                    LastModifiedBy = "Rahul",
                     LastModifiedDate = new DateTime(),
                 }
             };
